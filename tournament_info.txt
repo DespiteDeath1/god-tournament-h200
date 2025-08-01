@@ -1,0 +1,2 @@
+REPO_URL=https://github.com/dada22231/god-tournament-h200
+COMMIT_HASH=12aa9e53731dab07ff865ef28b8a4cf986e99e2f
